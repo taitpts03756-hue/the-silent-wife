@@ -1,0 +1,6 @@
+{
+  "name": "Váy Cưới Đêm",
+  "description": "Game kinh dị sinh tồn góc nhìn thứ nhất 3D trong ngôi nhà gia đình, né tránh người vợ AI thông minh và tìm thuốc giải.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
